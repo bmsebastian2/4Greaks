@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    block-size: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.card {
+    width: 30vw;
+}
+
+.card img {
+    width: 25%;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 0.5rem;
+}
+
+header div:nth-child(1) {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+
+}
+
+header div:nth-child(2) {
+
+    display: flex;
+    justify-content: end;
+    align-items: center;
+
+}
+
+
+section {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-direction: row;
+    padding: 0.5rem;
+
+}
+
+section input {
+    padding: 0.5rem;
+    margin: 0.2rem;
+    border: none;
+    border-bottom: 1px solid gray;
+
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    padding: 0.5rem;
+}
+
+button {
+    padding: 1rem 2rem;
+    border-radius: 0.5rem;
+    font-style: italic;
+    border: none;
+    cursor: pointer;
+    background-color: #007acc;
+    color: white;
+    transition: background-color 0.3s ease;
+}
